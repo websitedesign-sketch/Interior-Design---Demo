@@ -1,6 +1,6 @@
-# [Project name]
+# AK Interiors — Luxury Interior Design Studio
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A premium single-page marketing website for Aria Kapoor's interior design studio, built to attract high-net-worth clients and generate consultation leads.
 
 ## Run & Operate
 
